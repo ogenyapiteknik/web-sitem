@@ -22,6 +22,7 @@
 
    SLIDERDAN FOTOĞRAF ÇIKARMAK: satırdaki  slider: true  ifadesini silin (dosyaya dokunmayın).
    Hatalı bir id yazarsanız tarayıcı konsolunda (F12) uyarı görürsünüz.
+   Dosyanın sonunda fotoğraflarda sağ tık ve sürüklemeyi engelleyen bir blok vardır.
    ===================================================================== */
 (function (w) {
     'use strict';
@@ -268,4 +269,21 @@
     });
 
     w.OGEN = { yol: yol, FOTOLAR: FOTOLAR, KATEGORILER: KATEGORILER, PROJELER: PROJELER, SLIDER: SLIDER };
+
+    /* =====================================================================
+       FOTOĞRAF KORUMA (caydırıcı)
+       Fotoğraflarda sağ tık menüsünü ve sürükleyip bırakmayı engeller.
+       Ekran görüntüsünü ve geliştirici araçlarını engelleyemez.
+       Kapatmak için bu bloğun tamamını silin.
+       ===================================================================== */
+    var doc = w.document;
+    doc.addEventListener('contextmenu', function (e) {
+        if (e.target && e.target.tagName === 'IMG') e.preventDefault();
+    });
+    doc.addEventListener('dragstart', function (e) {
+        if (e.target && e.target.tagName === 'IMG') e.preventDefault();
+    });
+    var st = doc.createElement('style');
+    st.textContent = 'img{-webkit-user-drag:none;-webkit-touch-callout:none}';
+    (doc.head || doc.documentElement).appendChild(st);
 })(window);
