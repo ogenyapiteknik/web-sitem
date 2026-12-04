@@ -755,56 +755,15 @@
             <button type="button" class="ref-lb-btn ref-lb-next" id="refLbNext" aria-label="Sonraki fotoğraf">&rsaquo;</button>
         </div>
 
+        <script src="js/fotograflar.js"></script>
         <script>
             (function () {
-                /* ===== PROJELER =====
-                   Her proje için fotoğraf atamak üzere "foto" listesine numara yazın.
-                   Numara, assets/slider/slider-XX.jpg dosyasının XX kısmıdır. Örnek: foto: [9, 10, 12]
-                   "kapak": kart üzerinde görünecek fotoğrafın numarası. Boş (null) bırakılırsa
-                   projenin ilk fotoğrafı kullanılır; hiç fotoğraf yoksa kart kırmızı görünür.
-                   Aynı fotoğraf birden fazla projede kullanılabilir. */
-                var PROJELER = [
-                    { ad: 'Ekolojik Enerji 33 mW Biyokütle Enerji Santrali', il: 'Tekirdağ',  kapak: null, foto: [] },
-                    { ad: 'Halkalı-Kapıkule Demiryolu Hattı-Lüleburgaz Sanat Yapıları',          il: 'Kırklareli', kapak: null, foto: [] },
-                    { ad: 'Meram Biyogaz Enerji Santrali',             il: 'Konya',      kapak: null, foto: [] },
-                    { ad: 'İstanbul Havalimanı-İGA Çok Katlı Otopark Projesi ',                       il: 'İstanbul',   kapak: null, foto: [] },
-                    { ad: 'İstanbul Havalimanı-THY Destek Binaları-B Zone-Kargo Tesisleri',              il: 'İstanbul',   kapak: null, foto: [] },
-                    { ad: 'İstanbul Havalimanı-THY Destek Binaları-C Zone-Su Deposu ve Yangın Pompa Merkezi',              il: 'İstanbul',   kapak: null, foto: [] },
-                    { ad: 'İstanbul Havalimanı-THY Destek Binaları-D Zone-Uçak İçi İkram Hizmetleri Binası',              il: 'İstanbul',   kapak: null, foto: [] },
-                    { ad: 'Kuzey Marmara Otoyolu-Odayeri Bağlantı Yolları Sanat Yapıları İnşaatı',              il: 'İstanbul',   kapak: null, foto: [] },
-                    { ad: 'Çimsa-Afyon Çimento Fabrikası İnşaatı',              il: 'Afyon',   kapak: null, foto: [] }
-                ];
-
-                /* ===== FOTOĞRAF LİSTESİ =====
-                   Fotoğraf eklemek/çıkarmak için ilgili "foto" listesindeki numarayı değiştirin.
-                   Numara, assets/slider/slider-XX.jpg dosyasının XX kısmıdır. */
-                var KATEGORILER = [
-                    { ad: 'Kaba İnşaat İşleri', kisa: 'Kaba İnşaat', alt: [
-                        { ad: 'Betonarme Yapı İmalatları', kisa: 'Betonarme', foto: [9, 10, 12, 18, 20, 22, 23, 24, 25, 26, 29, 31, 32, 34, 42, 44, 52, 61, 63, 69, 76] },
-                        { ad: 'Duvar Örme-Sıva-Boya İşleri', kisa: 'Duvar Örme, Sıva, Boya', foto: [13, 49, 68] },
-                        { ad: 'Yapısal Beton Tamiratı İşleri', kisa: 'Beton Tamiratı', foto: [28, 33, 50, 51, 64, 70] }
-                    ] },
-                    { ad: 'İnce İnşaat (Bitirme) İşleri', kisa: 'İnce İnşaat', alt: [
-                        { ad: 'Alüminyum Kompozit ve Cam Giydirme Cephe Sistemleri', kisa: 'Giydirme Cephe', foto: [4, 5, 6, 17, 39, 74] },
-                        { ad: 'Cam Bölme Sistemleri', kisa: 'Cam Bölme', foto: [56] },
-                        { ad: 'Seramik ve Fayans Kaplama İşleri', kisa: 'Seramik ve Fayans', foto: [53] },
-                        { ad: 'Sıva-Boya İşleri', kisa: 'Sıva ve Boya', foto: [15, 40] }
-                    ] },
-                    { ad: 'Çelik ve Metal İşleri, Çatı ve Cephe Kaplama', kisa: 'Çelik Yapılar, Cephe Kaplama', alt: [
-                        { ad: 'Yapısal Çelik İmalat ve Montajı', kisa: 'Çelik İmalat ve Montaj', foto: [27, 78] },
-                        { ad: 'Çatı ve Cephe Kaplama', kisa: 'Çatı ve Cephe Kaplama', foto: [7, 38, 46, 48, 54, 60, 65, 67, 71] },
-                        { ad: 'Metal Kapı, Merdiven, Korkuluk ve Platform İşleri', kisa: 'Kapı, Merdiven, Korkuluk', foto: [1, 2, 14, 19, 55, 59] }
-                    ] },
-                    { ad: 'Saha ve Çevre Düzenleme İşleri', kisa: 'Saha ve Çevre', alt: [
-                        { ad: 'Saha Betonları', kisa: 'Saha Betonları', foto: [62, 72] },
-                        { ad: 'Tel Örgü ve Panel Çit Yapımı', kisa: 'Tel Örgü ve Çit', foto: [30, 37, 47, 66, 77] }
-                    ] },
-                    { ad: 'İzolasyon ve Yüzey Kaplama İşleri', kisa: 'İzolasyon ve Kaplama', alt: [
-                        { ad: 'Bitümlü Membran Su Yalıtımı', kisa: 'Su Yalıtımı', foto: [8, 11, 35, 41] },
-                        { ad: 'Epoksi Esaslı Yüzey Kaplama', kisa: 'Epoksi Kaplama', foto: [58] },
-                        { ad: 'Polyurea Esaslı Yüzey Kaplama', kisa: 'Polyurea Kaplama', foto: [3, 16] }
-                    ] }
-                ];
+                /* ===== VERİ =====
+                   Projeler, kategoriler ve fotoğraflar js/fotograflar.js dosyasından gelir.
+                   Fotoğraf eklemek, çıkarmak veya kategori/proje değiştirmek için o dosyayı düzenleyin. */
+                var OG = window.OGEN || { PROJELER: [], KATEGORILER: [] };
+                var PROJELER = OG.PROJELER;
+                var KATEGORILER = OG.KATEGORILER;
 
                 /* Fotoğraf boyutları (genişlik, yükseklik). Yeni fotoğraf eklenirse buraya da eklenebilir, eklenmese de çalışır. */
                 var BOYUT = {
@@ -820,7 +779,18 @@
                     55: [860, 1147], 56: [917, 688], 57: [694, 520], 58: [1200, 896], 59: [639, 856], 60: [1341, 800],
                     61: [879, 495], 62: [1056, 791], 63: [718, 718], 64: [747, 557], 65: [1600, 1200], 66: [1027, 767],
                     67: [1105, 829], 68: [906, 677], 69: [973, 727], 70: [1106, 722], 71: [1001, 673], 72: [1108, 831],
-                    73: [1041, 1180], 74: [825, 771], 75: [582, 1037], 76: [808, 604], 77: [1059, 684], 78: [1229, 811]
+                    73: [1041, 1180], 74: [825, 771], 75: [582, 1037], 76: [808, 604], 77: [1059, 684], 78: [1229, 811],
+                    201: [512, 288], 202: [1920, 1424], 203: [1920, 1424], 204: [1920, 1424], 205: [1424, 1920], 206: [1424, 1920],
+                    207: [1440, 1920], 208: [1920, 1440], 209: [1920, 1440], 210: [1920, 1440], 211: [1920, 1440], 212: [1920, 1440],
+                    213: [4608, 3456], 214: [1920, 1440], 215: [2592, 1944], 216: [1920, 1440], 217: [1920, 1440], 221: [1024, 576],
+                    222: [1024, 576], 224: [1536, 2040], 251: [1920, 1440], 252: [1440, 1920], 253: [1440, 1920], 254: [1440, 1920],
+                    255: [1440, 1920], 258: [1073, 874], 300: [1920, 1440], 301: [1920, 1440], 302: [1920, 1440], 303: [1456, 1776],
+                    304: [1440, 1920], 305: [1920, 1291], 306: [1920, 1440], 307: [1920, 1440], 308: [1920, 1168], 309: [1440, 1920],
+                    310: [1440, 1920], 311: [1920, 1440], 312: [1920, 1440], 313: [1200, 1600], 314: [1600, 1200], 315: [1600, 1200],
+                    350: [1920, 1440], 351: [1200, 1600], 352: [1200, 1600], 353: [1200, 1600], 354: [1200, 1600], 355: [1200, 1600],
+                    400: [1440, 1920], 402: [1440, 1920], 404: [1920, 1440], 405: [1440, 1920], 406: [1440, 1920], 407: [1280, 719],
+                    408: [1600, 900], 409: [1600, 900], 410: [1600, 1447], 450: [1448, 1086], 451: [1086, 1448], 452: [1200, 1600],
+                    453: [899, 1600], 454: [1200, 1600], 455: [1920, 1080], 456: [1448, 1086]
                 };
 
                 var elKat = document.getElementById('refKat');
@@ -845,14 +815,23 @@
 
                 function yol(n) { return 'assets/slider/slider-' + (n < 10 ? '0' : '') + n + '.jpg'; }
                 function topla(a) { return a.foto.length; }
-                function katSayi(k) { return k.alt.reduce(function (t, a) { return t + topla(a); }, 0); }
-                var toplam = KATEGORILER.reduce(function (t, k) { return t + katSayi(k); }, 0);
+                /* Bir fotoğraf birden fazla kategoride olsa bile sayıda bir kez sayılır. */
+                function katSayi(k) {
+                    var g = {};
+                    k.alt.forEach(function (a) { a.foto.forEach(function (n) { g[n] = 1; }); });
+                    return Object.keys(g).length;
+                }
+                var toplam = (function () {
+                    var g = {};
+                    KATEGORILER.forEach(function (k) { k.alt.forEach(function (a) { a.foto.forEach(function (n) { g[n] = 1; }); }); });
+                    return Object.keys(g).length;
+                })();
 
                 /* Fotoğraf numarası -> hizmet adı */
                 var FOTO_ETIKET = {};
                 KATEGORILER.forEach(function (k) {
                     k.alt.forEach(function (a) {
-                        a.foto.forEach(function (n) { FOTO_ETIKET[n] = a.ad; });
+                        a.foto.forEach(function (n) { if (!FOTO_ETIKET[n]) FOTO_ETIKET[n] = a.ad; });
                     });
                 });
 
@@ -952,11 +931,16 @@
                     }
 
                     liste = [];
+                    var gorulenFoto = {};   /* iki kategoride olan fotoğraf listede bir kez görünür */
                     KATEGORILER.forEach(function (k, i) {
                         if (secKat >= 0 && secKat !== i) return;
                         k.alt.forEach(function (a, j) {
                             if (secAlt >= 0 && secAlt !== j) return;
-                            a.foto.forEach(function (n) { liste.push({ n: n, etiket: a.ad }); });
+                            a.foto.forEach(function (n) {
+                                if (gorulenFoto[n]) return;
+                                gorulenFoto[n] = true;
+                                liste.push({ n: n, etiket: a.ad });
+                            });
                         });
                     });
 
