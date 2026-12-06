@@ -117,7 +117,7 @@
                                 </div>
                                 <input type="text" name="_honey" class="contact-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
                                 <button class="contact-submit" type="submit">GÖNDER <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i></button>
-                                <p class="contact-form-note" id="contactStatus" role="status" aria-live="polite">Mesajınız doğrudan bize iletilir; en kısa sürede size dönüş yapacağız.</p>
+                                <p class="contact-form-note" id="contactStatus" role="status" aria-live="polite">Mesajınız doğrudan bize iletilir; bir kopyası e-posta adresinize de gönderilir.</p>
                             </form>
                         </div>
                     </section>
@@ -160,6 +160,8 @@
                     _template: 'table',
                     _captcha: 'false'
                 };
+                // Gönderene giden otomatik kopya (FormSubmit autoresponse)
+                data._autoresponse = 'Merhaba ' + data.name + ',\n\nMesajınız OGEN Yapı Teknik\'e ulaştı. En kısa sürede sizinle iletişime geçeceğiz.\n\n--- Gönderdiğiniz mesajın kopyası ---\nAdı ve Soyadı: ' + data.name + '\nTelefon: ' + data.phone + '\nE-posta: ' + data.email + '\n\nMesaj:\n' + data.message + '\n\nOGEN Yapı Teknik\n+90 543 860 4944';
                 btn.disabled = true;
                 btn.textContent = 'GÖNDERİLİYOR...';
                 setStatus('Mesajınız gönderiliyor...');
@@ -171,7 +173,7 @@
                   .then(function (res) {
                       if (res.ok && String(res.body.success) === 'true') {
                           form.reset();
-                          setStatus('Mesajınız bize ulaştı. En kısa sürede size dönüş yapacağız.', 'ok');
+                          setStatus('Mesajınız bize ulaştı; bir kopyası e-posta adresinize gönderildi. En kısa sürede dönüş yapacağız.', 'ok');
                       } else { throw new Error('send failed'); }
                   })
                   .catch(function () {
