@@ -19,9 +19,9 @@
         .hero{position:relative;padding:35px 0 34px;background:radial-gradient(circle at 78% 35%,rgba(200,16,46,.07),transparent 55%),linear-gradient(180deg,#313940 0%,var(--og-bg-hero) 55%,var(--og-bg) 100%);overflow-x:clip;isolation:isolate}
         .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(43,50,56,.25) 0%,rgba(43,50,56,.72) 40%,var(--og-bg-hero) 60%),url("assets/slider/slider-12.jpg") left center/cover no-repeat;filter:grayscale(1) brightness(.8);opacity:.3;pointer-events:none}
         .hero-copy{position:relative;z-index:3;pointer-events:none}
-        .eyebrow{color:var(--og-red);font-weight:700;letter-spacing:.12em;font-size:.76rem;text-transform:uppercase}
+        .eyebrow{color:var(--og-red);font-weight:700;letter-spacing:.12em;font-size:.843rem;text-transform:uppercase}
         .hero h1{font-size:clamp(1.8rem,3.1vw,2.45rem);font-weight:800;color:#fff;line-height:1.12}
-        .hero p{font-size:.82rem;color:rgba(255,255,255,.68);max-width:500px;line-height:1.65}
+        .hero p{font-size:.903rem;color:rgba(255,255,255,.68);max-width:500px;line-height:1.65}
         .hero-media-wrap{position:relative;padding-bottom:28px;z-index:4}
         .hero-frame{position:relative;aspect-ratio:16/10;isolation:isolate;--peek:24%;--step:calc(7% + var(--peek));touch-action:pan-y}
         .hero-slide{position:absolute;inset:0;border-radius:10px;overflow:hidden;border:1px solid var(--og-line);background:#1c2227;opacity:0;pointer-events:none;will-change:transform,opacity;transition:transform .6s cubic-bezier(.22,.61,.36,1),opacity .6s ease}
@@ -47,10 +47,10 @@
         .og-lightbox-close{position:absolute;top:16px;right:22px;border:0;background:transparent;color:#fff;font-size:38px;line-height:1;cursor:pointer}
         .hero-counter{position:absolute;right:0;bottom:0;background:#20262b;border:1px solid var(--og-line);color:rgba(255,255,255,.75);font-size:.74rem;padding:3px 9px;border-radius:4px}
         .trust{background:#2b3238;border-top:1px solid var(--og-line);border-bottom:1px solid var(--og-line)}
-        .trust-item{display:flex;align-items:center;justify-content:center;gap:14px;padding:16px 12px;font-size:.84rem;color:rgba(255,255,255,.66);line-height:1.35;position:relative}
+        .trust-item{display:flex;align-items:center;justify-content:center;gap:14px;padding:16px 12px;font-size:.923rem;color:rgba(255,255,255,.66);line-height:1.35;position:relative}
         .trust-item+.trust-item::before{content:"";position:absolute;left:0;top:22%;bottom:22%;width:1px;background:var(--og-line)}
-        .trust-ico{flex:0 0 auto;width:38px;height:38px;fill:none;stroke:#fff;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.92}
-        .trust-item strong{display:block;color:#fff;font-size:.95rem;font-weight:700;margin-bottom:2px}
+        .trust-ico{flex:0 0 auto;width:46px;height:46px;fill:#fff;opacity:.94}
+        .trust-item strong{display:block;color:#fff;font-size:1.033rem;font-weight:700;margin-bottom:2px}
         .sec{padding:52px 0}
         .sec-title{font-size:clamp(1.35rem,2.25vw,1.8rem);font-weight:700;color:#fff}
         .sec-sub{color:rgba(255,255,255,.6);font-size:.78rem;max-width:640px}
@@ -74,9 +74,9 @@
         .gal-cap{display:none}
         .gal-item.main .gal-cap{display:none}
         .step{border-left:2px solid var(--og-red);padding:2px 0 2px 13px;height:100%}
-        .step b{color:var(--og-red);font-size:.95rem;font-weight:700;display:block;margin-bottom:4px}
-        .step h3{font-size:1rem;font-weight:700;color:#fff;margin:0 0 4px}
-        .step p{font-size:.85rem;color:rgba(255,255,255,.6);margin:0;line-height:1.5}
+        .step b{color:var(--og-red);font-size:1.033rem;font-weight:700;display:block;margin-bottom:4px}
+        .step h3{font-size:1.083rem;font-weight:700;color:#fff;margin:0 0 4px}
+        .step p{font-size:.933rem;color:rgba(255,255,255,.6);margin:0;line-height:1.5}
         .cta{background:var(--og-red);color:#fff;padding:18px 0}
         .cta-title{font-size:1.15rem;font-weight:700;margin:0}
         .cta a.tel{color:#fff;font-size:1.1rem;font-weight:700;text-decoration:none}
@@ -84,13 +84,13 @@
         .mbar{display:none}
         @media(min-width:992px){
             .hero .row{--bs-gutter-x:2.6rem}
-            .trust-item{font-size:.72rem}
-            .trust-ico{width:34px;height:34px}
-            .trust-item strong{font-size:.78rem}
+            .trust-item{font-size:.803rem}
+            .trust-ico{width:42px;height:42px}
+            .trust-item strong{font-size:.863rem}
             .sec .row{--bs-gutter-y:1rem}
-            .step b{font-size:.9rem}
-            .step h3{font-size:.78rem}
-            .step p{font-size:.68rem}
+            .step b{font-size:.983rem}
+            .step h3{font-size:.863rem}
+            .step p{font-size:.763rem}
         }
         @media(max-width:991px){
             .hero-frame{--peek:12%}
@@ -101,7 +101,7 @@
         @media(max-width:767px){
             .trust-item{justify-content:flex-start;gap:10px;padding:12px 10px}
             .trust-item+.trust-item::before{display:none}
-            .trust-ico{width:30px;height:30px}
+            .trust-ico{width:36px;height:36px}
             .sec{padding:48px 0}.hero{padding:36px 0 44px}
             .og-nav .navbar-brand{gap:10px!important}
             .og-logo{height:96px;margin:-20px 0 -36px}
@@ -261,10 +261,10 @@
         <section class="trust" aria-label="Öne çıkanlar">
             <div class="container px-4 px-lg-5">
                 <div class="row row-cols-2 row-cols-lg-4 g-0">
-                    <div class="col trust-item"><svg class="trust-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 9a5 5 0 0 1 10 0"/><path d="M5 9h14"/><path d="M12 4v5"/><path d="M8.5 9v1.5a3.5 3.5 0 0 0 7 0V9"/><path d="M4 21v-1.5A4.5 4.5 0 0 1 8.5 15h7a4.5 4.5 0 0 1 4.5 4.5V21"/></svg><div><strong>Türkiye Geneli</strong>Farklı Ölçekte Projeler</div></div>
-                    <div class="col trust-item"><svg class="trust-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><div><strong>Tek Elden Çözüm</strong>Tamamlayıcı İşlerin Yapımı</div></div>
-                    <div class="col trust-item"><svg class="trust-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg><div><strong>İş Sağlığı ve Güvenliği</strong>Her İşin Ayrılmaz Parçası</div></div>
-                    <div class="col trust-item"><svg class="trust-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><div><strong>Süre &bull; Bütçe &bull; Teknik Uyum</strong>Kontrollü Proje Yönetimi</div></div>
+                    <div class="col trust-item"><svg class="trust-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 9c0 5.33-8 5.33-8 0h2c0 2.67 4 2.67 4 0m6 9v3H4v-3c0-2.67 5.33-4 8-4s8 1.33 8 4m-1.9 0c0-.64-3.13-2.1-6.1-2.1S5.9 17.36 5.9 18v1.1h12.2M12.5 2c.28 0 .5.22.5.5v3h1V3a3.89 3.89 0 0 1 2.25 3.75s.7.14.75 1.25H7c0-1.11.75-1.25.75-1.25A3.89 3.89 0 0 1 10 3v2.5h1v-3c0-.28.22-.5.5-.5"/></svg><div><strong>Türkiye Geneli</strong>Farklı Ölçekte Projeler</div></div>
+                    <div class="col trust-item"><svg class="trust-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 2a2 2 0 0 0-2 2 2 2 0 0 0 2 2 2 2 0 0 0 2-2 2 2 0 0 0-2-2m-2 12c-.25 0-.46-.18-.5-.42l-.37-2.65c-.63-.25-1.17-.59-1.69-.99l-2.49 1.01c-.22.08-.49 0-.61-.22l-2-3.46a.493.493 0 0 1 .12-.64l2.11-1.66L4.5 12l.07-1-2.11-1.63a.493.493 0 0 1-.12-.64l2-3.46c.12-.22.39-.31.61-.22l2.49 1c.52-.39 1.06-.73 1.69-.98l.37-2.65c.04-.24.25-.42.5-.42h4c.25 0 .46.18.5.42l.37 2.65c.63.25 1.17.59 1.69.98l2.49-1c.22-.09.49 0 .61.22l2 3.46c.13.22.07.49-.12.64L19.43 11l.07 1-.07 1 2.11 1.63c.19.15.25.42.12.64l-2 3.46c-.12.22-.39.31-.61.22l-2.49-1c-.52.39-1.06.73-1.69.98l-.37 2.65c-.04.24-.25.42-.5.42zm1.25-18-.37 2.61c-1.2.25-2.26.89-3.03 1.78L5.44 7.35l-.75 1.3L6.8 10.2a5.55 5.55 0 0 0 0 3.6l-2.12 1.56.75 1.3 2.43-1.04c.77.88 1.82 1.52 3.01 1.76l.37 2.62h1.52l.37-2.61c1.19-.25 2.24-.89 3.01-1.77l2.43 1.04.75-1.3-2.12-1.55c.4-1.17.4-2.44 0-3.61l2.11-1.55-.75-1.3-2.41 1.04a5.42 5.42 0 0 0-3.03-1.77L12.75 4z"/></svg><div><strong>Tek Elden Çözüm</strong>Tamamlayıcı İşlerin Yapımı</div></div>
+                    <div class="col trust-item"><svg class="trust-ico" viewBox="0 0 640 512" aria-hidden="true" focusable="false"><path d="M598.1 75.4c10.7-7.8 13.1-22.8 5.3-33.5s-22.8-13.1-33.5-5.3l-74.5 54.2-9.9-6.6C465.8 71 442.6 64 418.9 64H215.7c-26.7 0-52.5 8.9-73.4 25.1L70.1 36.6c-10.7-7.8-25.7-5.4-33.5 5.3s-5.4 25.7 5.3 33.5l88 64c9.6 6.9 22.7 5.9 31.1-2.4l3.9-3.9c13.5-13.5 31.8-21.1 50.9-21.1h46.3l-91.7 91.7c-15.6 15.6-15.6 40.9 0 56.6l.8.8C218 308 294 308 340.9 261.1L368 234l97.8 97.8c15.6 15.6 15.6 40.9 0 56.6l-9.8 9.8-31-31c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l28 28c-17.5 10.4-37.2 16.7-57.6 18.5L313 399c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l15 15h-3.8c-36.1 0-70.7-14.3-96.2-39.8L65 279c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l129.1 129.2c34.5 34.5 81.3 53.9 130.1 53.9h51.8l1 1 1-1h5.7c48.8 0 95.6-19.4 130.1-53.9l19.9-19.9c1.2-1.2 2.3-2.3 3.4-3.5.7-.5 1.3-1.1 1.9-1.7L609 313c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-53.8 53.8c-4.2-12.8-11.3-24.9-21.5-35.1L385 183c-9.4-9.4-24.6-9.4-33.9 0L307 227.1c-26.5 26.5-68.5 28-96.7 4.6L309 133c13.4-13.4 31.6-21 50.6-21.1h59.5c14.2 0 28.1 4.2 39.9 12.1l23.7 16c8.4 5.6 19.3 5.3 27.4-.6z"/></svg><div><strong>İş Sağlığı ve Güvenliği</strong>Her İşin Ayrılmaz Parçası</div></div>
+                    <div class="col trust-item"><svg class="trust-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 11c0 5.55-3.84 10.74-9 12-5.16-1.26-9-6.45-9-12V5l9-4 9 4zm-9 10c3.75-1 7-5.46 7-9.78V6.3l-7-3.12L5 6.3v4.92C5 15.54 8.25 20 12 21m-2-4-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9"/></svg><div><strong>Süre &bull; Bütçe &bull; Teknik Uyum</strong>Kontrollü Proje Yönetimi</div></div>
                 </div>
             </div>
         </section>
