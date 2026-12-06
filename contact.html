@@ -22,37 +22,42 @@
             --ogen-amber: #f3a51b;
         }
         body { background: #fff; color: var(--ogen-ink); font-family: Arial, Helvetica, sans-serif; }
-        .contact-section { padding: 3.25rem 0 4.5rem; }
-        .contact-grid { display: grid; grid-template-columns: minmax(280px, .78fr) minmax(420px, 1.12fr); gap: 2rem; align-items: stretch; }
+        .contact-section { padding: 2.1rem 0 .6rem; }
+        .contact-grid { display: grid; grid-template-columns: minmax(280px, .78fr) minmax(420px, 1.12fr); gap: 1.5rem; align-items: stretch; }
         .contact-card { background: #fff; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 28px rgba(24, 36, 52, .13); border: 1px solid rgba(25, 40, 60, .05); }
-        .contact-card-heading { min-height: 65px; padding: 1.15rem 1.8rem; display: flex; align-items: center; gap: .7rem; background: var(--ogen-red); color: #fff; font-size: 1.22rem; font-weight: 800; letter-spacing: .025em; }
+        .contact-card-heading { min-height: 50px; margin: 0; padding: .75rem 1.6rem; display: flex; align-items: center; gap: .7rem; background: #2b3238; color: var(--ogen-red); font-size: 1.15rem; font-weight: 800; letter-spacing: .025em; }
         .contact-card-heading::before { content: ""; width: 10px; height: 10px; flex: 0 0 10px; border-radius: 50%; background: var(--ogen-amber); box-shadow: 0 0 10px rgba(243,165,27,.75); }
-        .contact-info-body { padding: 1.9rem 1.85rem 1.5rem; }
-        .contact-info-item { display: grid; grid-template-columns: 48px 1fr; gap: 1rem; align-items: center; padding: 1.2rem 0; border-bottom: 1px solid var(--ogen-line); }
-        .contact-info-item:first-child { padding-top: .55rem; }
+        .contact-info-body { padding: 1rem 1.6rem 1.1rem; }
+        .contact-info-item { display: grid; grid-template-columns: 44px 1fr; gap: .9rem; align-items: center; padding: .75rem 0; border-bottom: 1px solid var(--ogen-line); }
+        .contact-info-item:first-child { padding-top: .2rem; }
         .contact-info-item:last-of-type { border-bottom: 0; }
-        .contact-icon { width: 48px; height: 48px; display: grid; place-items: center; border: 1px solid #dce3eb; border-radius: 13px; background: #f0f3f7; color: var(--ogen-ink); font-size: 1.25rem; }
+        .contact-icon { width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid #dce3eb; border-radius: 13px; background: #f0f3f7; color: var(--ogen-ink); font-size: 1.25rem; }
         .contact-icon.address { background: #eaf0ff; border-color: #c8d6ff; color: var(--ogen-blue); }
-        .contact-info-label { display: block; margin-bottom: .28rem; color: var(--ogen-muted); font-size: .88rem; letter-spacing: .08em; }
-        .contact-info-value { color: var(--ogen-ink); font-size: 1.05rem; font-weight: 600; line-height: 1.55; overflow-wrap: anywhere; text-decoration: none; }
+        .contact-info-label { display: block; margin-bottom: .1rem; color: var(--ogen-muted); font-size: .8rem; letter-spacing: .08em; }
+        .contact-info-value { color: var(--ogen-ink); font-size: 1.05rem; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; text-decoration: none; }
         a.contact-info-value:hover { color: var(--ogen-blue); }
-        .contact-socials { display: flex; gap: .65rem; padding-top: 1.15rem; }
-        .contact-social { width: 46px; height: 46px; display: inline-grid; place-items: center; border: 1px solid #dce3eb; border-radius: 12px; background: #f0f3f7; color: var(--ogen-ink); font-size: 1.25rem; text-decoration: none; transition: background .2s ease, color .2s ease, transform .2s ease; }
+        .contact-socials { display: flex; gap: .65rem; padding-top: .85rem; }
+        .contact-social { width: 42px; height: 42px; display: inline-grid; place-items: center; border: 1px solid #dce3eb; border-radius: 12px; background: #f0f3f7; color: var(--ogen-ink); font-size: 1.25rem; text-decoration: none; transition: background .2s ease, color .2s ease, transform .2s ease; }
         .contact-social:hover { background: var(--ogen-navy); color: #fff; transform: translateY(-2px); }
-        .contact-form-body { padding: 1.9rem 2rem 2rem; }
-        .contact-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+        .contact-form-body { padding: 1rem 1.6rem 1rem; }
+        .contact-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem 1.1rem; }
         .contact-field { min-width: 0; }
         .contact-field.full { grid-column: 1 / -1; }
-        .contact-field label { display: block; margin: 0 0 .55rem; color: var(--ogen-ink); font-size: .98rem; font-weight: 800; letter-spacing: .035em; }
-        .contact-field input, .contact-field textarea { width: 100%; min-height: 54px; padding: .9rem 1.15rem; border: 1px solid #d9e0e8; border-radius: 13px; outline: none; background: #f7f8fa; color: var(--ogen-ink); font: inherit; transition: border-color .2s ease, box-shadow .2s ease, background .2s ease; }
-        .contact-field textarea { min-height: 155px; resize: vertical; }
+        .contact-field label { display: block; margin: 0 0 .3rem; color: var(--ogen-ink); font-size: .9rem; font-weight: 800; letter-spacing: .035em; }
+        .contact-field input, .contact-field textarea { width: 100%; min-height: 44px; padding: .55rem 1rem; border: 1px solid #d9e0e8; border-radius: 13px; outline: none; background: #f7f8fa; color: var(--ogen-ink); font: inherit; transition: border-color .2s ease, box-shadow .2s ease, background .2s ease; }
+        .contact-field textarea { min-height: 62px; resize: vertical; }
         .contact-field input::placeholder, .contact-field textarea::placeholder { color: #9aa7b7; }
         .contact-field input:focus, .contact-field textarea:focus { border-color: #8ba9ef; background: #fff; box-shadow: 0 0 0 3px rgba(36,99,235,.1); }
-        .contact-submit { margin-top: 1.35rem; min-height: 52px; padding: .85rem 1.7rem; border: 0; border-radius: 12px; background: var(--ogen-navy); color: #fff; font-weight: 800; letter-spacing: .04em; transition: background .2s ease, transform .2s ease; }
+        .contact-submit { margin-top: .9rem; min-height: 44px; padding: .6rem 1.6rem; border: 0; border-radius: 12px; background: var(--ogen-navy); color: #fff; font-weight: 800; letter-spacing: .04em; transition: background .2s ease, transform .2s ease; }
         .contact-submit:hover { background: #202b3d; transform: translateY(-1px); }
-        .contact-form-note { margin: .85rem 0 0; color: var(--ogen-muted); font-size: .86rem; line-height: 1.5; }
-        @media (max-width: 991.98px) { .contact-grid { grid-template-columns: 1fr; gap: 1.5rem; } .contact-section { padding-top: 2.25rem; } }
-        @media (max-width: 575.98px) { .contact-section { padding: 1.5rem 0 3rem; } .contact-card-heading { padding: 1rem 1.2rem; font-size: 1.08rem; } .contact-info-body, .contact-form-body { padding: 1.25rem 1.15rem; } .contact-form-grid { grid-template-columns: 1fr; gap: 1rem; } .contact-field.full { grid-column: auto; } .contact-info-value { font-size: .98rem; } }
+        .contact-submit:disabled { opacity: .65; cursor: wait; transform: none; }
+        .contact-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+        .contact-form-note.ok { color: #1a7f3c; font-weight: 700; }
+        .contact-form-note.err { color: #b3261e; font-weight: 700; }
+        .contact-form-note a { color: inherit; }
+        .contact-form-note { margin: .6rem 0 0; color: var(--ogen-muted); font-size: .84rem; line-height: 1.4; }
+        @media (max-width: 991.98px) { .contact-grid { grid-template-columns: 1fr; gap: 1.5rem; } .contact-section { padding-top: 2.1rem; } }
+        @media (max-width: 575.98px) { .contact-section { padding: 1.5rem 0 3rem; } .contact-card-heading { padding: 1rem 1.2rem; font-size: 1.08rem; } .contact-info-body, .contact-form-body { padding: 1rem 1.15rem; } .contact-form-grid { grid-template-columns: 1fr; gap: 1rem; } .contact-field.full { grid-column: auto; } .contact-info-value { font-size: .98rem; } }
     </style>
 </head>
 <body class="d-flex flex-column min-vh-100">
@@ -91,7 +96,7 @@
                     <section class="contact-card" aria-labelledby="contact-form-title">
                         <h2 class="contact-card-heading" id="contact-form-title">İLETİŞİM FORMU</h2>
                         <div class="contact-form-body">
-                            <form id="ogenContactForm">
+                            <form id="ogenContactForm" novalidate>
                                 <div class="contact-form-grid">
                                     <div class="contact-field full">
                                         <label for="contactName">ADI VE SOYADI</label>
@@ -110,8 +115,9 @@
                                         <textarea id="contactMessage" name="message" placeholder="Mesajınızı buraya yazabilirsiniz." required></textarea>
                                     </div>
                                 </div>
+                                <input type="text" name="_honey" class="contact-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
                                 <button class="contact-submit" type="submit">GÖNDER <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i></button>
-                                <p class="contact-form-note">Gönder butonuna bastığınızda e-posta uygulamanız açılır ve mesajınız gönderime hazır hâle gelir.</p>
+                                <p class="contact-form-note" id="contactStatus" role="status" aria-live="polite">Mesajınız doğrudan bize iletilir; en kısa sürede size dönüş yapacağız.</p>
                             </form>
                         </div>
                     </section>
@@ -120,7 +126,7 @@
         </section>
     </main>
 
-    <footer class="bg-dark py-4 mt-auto">
+    <footer class="bg-dark py-2 mt-auto">
         <div class="container px-5">
             <div class="row align-items-center justify-content-between flex-column flex-sm-row">
                 <div class="col-auto"><div class="small m-0 text-white">Copyright &copy; OGEN Yapı Teknik</div></div>
@@ -131,16 +137,53 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/scripts.js"></script>
     <script>
-        document.getElementById('ogenContactForm').addEventListener('submit', function (event) {
-            event.preventDefault();
-            if (!this.reportValidity()) return;
-            var name = document.getElementById('contactName').value.trim();
-            var phone = document.getElementById('contactPhone').value.trim();
-            var email = document.getElementById('contactEmail').value.trim();
-            var message = document.getElementById('contactMessage').value.trim();
-            var body = 'Adı ve Soyadı: ' + name + '\nTelefon: ' + phone + '\nE-posta: ' + email + '\n\nMesaj:\n' + message;
-            window.location.href = 'mailto:ogenyapiteknik@gmail.com?subject=' + encodeURIComponent('Web Sitesi İletişim Formu') + '&body=' + encodeURIComponent(body);
-        });
+        (function () {
+            var form = document.getElementById('ogenContactForm');
+            var status = document.getElementById('contactStatus');
+            var btn = form.querySelector('.contact-submit');
+            var btnHtml = btn.innerHTML;
+            var defaultNote = status.textContent;
+            var ENDPOINT = 'https://formsubmit.co/ajax/ogenyapiteknik@gmail.com';
+
+            function setStatus(text, cls) { status.textContent = text; status.className = 'contact-form-note' + (cls ? ' ' + cls : ''); }
+
+            form.addEventListener('submit', function (event) {
+                event.preventDefault();
+                if (!form.reportValidity()) return;
+                if (form.elements._honey.value) return; // bot
+                var data = {
+                    name: form.elements.name.value.trim(),
+                    phone: form.elements.phone.value.trim(),
+                    email: form.elements.email.value.trim(),
+                    message: form.elements.message.value.trim(),
+                    _subject: 'Web Sitesi İletişim Formu',
+                    _template: 'table',
+                    _captcha: 'false'
+                };
+                btn.disabled = true;
+                btn.textContent = 'GÖNDERİLİYOR...';
+                setStatus('Mesajınız gönderiliyor...');
+                fetch(ENDPOINT, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                    body: JSON.stringify(data)
+                }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+                  .then(function (res) {
+                      if (res.ok && String(res.body.success) === 'true') {
+                          form.reset();
+                          setStatus('Mesajınız bize ulaştı. En kısa sürede size dönüş yapacağız.', 'ok');
+                      } else { throw new Error('send failed'); }
+                  })
+                  .catch(function () {
+                      var body = 'Adı ve Soyadı: ' + data.name + '\nTelefon: ' + data.phone + '\nE-posta: ' + data.email + '\n\nMesaj:\n' + data.message;
+                      var mailto = 'mailto:ogenyapiteknik@gmail.com?subject=' + encodeURIComponent('Web Sitesi İletişim Formu') + '&body=' + encodeURIComponent(body);
+                      status.className = 'contact-form-note err';
+                      status.innerHTML = 'Mesajınız şu an gönderilemedi. Lütfen tekrar deneyin, telefon/WhatsApp ile ulaşın ya da <a href="' + mailto + '">e-posta uygulamanızla gönderin</a>.';
+                  })
+                  .then(function () { btn.disabled = false; btn.innerHTML = btnHtml; });
+            });
+            form.addEventListener('input', function () { if (status.className.indexOf('ok') > -1) setStatus(defaultNote); });
+        })();
     </script>
 </body>
 </html>
