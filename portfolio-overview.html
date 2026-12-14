@@ -813,7 +813,7 @@
                 var galeriAcik = false, animasyonda = false, acikProje = -1, kartlar = [];
                 var azHareket = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-                function yol(n) { return 'assets/slider/slider-' + (n < 10 ? '0' : '') + n + '.jpg'; }
+                function yol(n) { return OG.yol ? OG.yol(n) : 'assets/slider/slider-' + (n < 10 ? '0' : '') + n + '.jpg'; }
                 function topla(a) { return a.foto.length; }
                 /* Bir fotoğraf birden fazla kategoride olsa bile sayıda bir kez sayılır. */
                 function katSayi(k) {
