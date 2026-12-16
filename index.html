@@ -51,7 +51,7 @@
         .trust-item+.trust-item::before{content:"";position:absolute;left:0;top:22%;bottom:22%;width:1px;background:var(--og-line)}
         .trust-ico{flex:0 0 auto;width:46px;height:46px;fill:#fff;opacity:.94}
         .trust-item strong{display:block;color:#fff;font-size:1.033rem;font-weight:700;margin-bottom:2px}
-        .sec{padding:52px 0}
+        .sec{padding:26px 0}
         .sec-title{font-size:clamp(1.35rem,2.25vw,1.8rem);font-weight:700;color:#fff}
         .sec-sub{color:rgba(255,255,255,.6);font-size:.78rem;max-width:640px}
         .svc{background:var(--og-card);border:1px solid var(--og-line);border-radius:10px;overflow:hidden;height:100%;display:flex;flex-direction:column;transition:transform .25s,border-color .25s;text-decoration:none;color:inherit}
@@ -80,7 +80,9 @@
         .cta{background:var(--og-red);color:#fff;padding:18px 0}
         .cta-title{font-size:1.15rem;font-weight:700;margin:0}
         .cta a.tel{color:#fff;font-size:1.1rem;font-weight:700;text-decoration:none}
-        .og-footer{background:#1c2226;color:rgba(255,255,255,.45);font-size:.68rem;padding:14px 0;text-align:center}
+        .og-footer{background:#1c2226;color:rgba(255,255,255,.66);font-size:.85rem;line-height:1.7;padding:18px 0;text-align:center}
+        .og-footer strong{color:#fff;font-weight:700}
+        .og-footer .og-copy{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--og-line);font-size:.75rem;color:rgba(255,255,255,.5)}
         .mbar{display:none}
         @media(min-width:992px){
             .hero .row{--bs-gutter-x:2.6rem}
@@ -102,7 +104,7 @@
             .trust-item{justify-content:flex-start;gap:10px;padding:12px 10px}
             .trust-item+.trust-item::before{display:none}
             .trust-ico{width:36px;height:36px}
-            .sec{padding:48px 0}.hero{padding:36px 0 44px}
+            .sec{padding:24px 0}.hero{padding:36px 0 44px}
             .og-nav .navbar-brand{gap:10px!important}
             .og-logo{height:96px;margin:-20px 0 -36px}
             .og-brand-text{font-size:.95rem}
@@ -410,9 +412,12 @@
         <img id="ogLightboxImg" src="" alt="">
     </div>
 
-    <footer class="og-footer">
-        Copyright © Ogen Yapı Teknik
-    </footer>
+    <div class="og-footer">
+        <div class="container px-4 px-lg-5">
+            <p class="mb-0"><strong>OGEN Yapı Teknik</strong>, merkezi Tekirdağ’ın Çorlu ilçesinde bulunan, başta Tekirdağ, Edirne, Kırklareli ve İstanbul olmak üzere Türkiye genelinde farklı ölçeklerdeki projelere hizmet veren bir mühendislik ve taahhüt firmasıdır. Kaba ve ince inşaat, çelik imalat ve montaj, çatı ve cephe kaplama, izolasyon ve yüzey kaplama ile çevre düzenleme (peyzaj) alanlarında danışmanlık, uygulama ve taahhüt çözümleri sunmaktadır.</p>
+            <p class="og-copy">Copyright © Ogen Yapı Teknik</p>
+        </div>
+    </div>
 
     <div class="mbar">
         <a href="tel:05438604944">Ara</a>
@@ -554,25 +559,6 @@
             }, { passive: true });
 
             render(null);
-        })();
-
-        (function () {
-            const re = /Copyright\s*©\s*Ogen Yapı Teknik/i;
-            function dedupeCopyright() {
-                const nodes = [];
-                const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
-                while (walker.nextNode()) {
-                    if (re.test(walker.currentNode.nodeValue) && walker.currentNode.parentElement) {
-                        nodes.push(walker.currentNode.parentElement);
-                    }
-                }
-                for (let i = 1; i < nodes.length; i++) {
-                    const el = nodes[i].closest('footer') || nodes[i];
-                    if (el && el.parentNode) el.remove();
-                }
-            }
-            document.addEventListener('DOMContentLoaded', dedupeCopyright);
-            window.addEventListener('load', () => { dedupeCopyright(); setTimeout(dedupeCopyright, 600); });
         })();
     </script>
 </body>
