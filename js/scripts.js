@@ -6,7 +6,7 @@
 /* ÜST MENÜ - TÜM SAYFALARDA AYNI MARKA ALANI */
 (function () {
     var MENU = [
-        { label: 'Anasayfa', href: 'index.html', match: ['index.html'] },
+        { label: 'Anasayfa', href: './', match: ['index.html'] },
         { label: 'Hakkımızda', href: 'about.html', match: ['about.html'] },
         { label: 'Hizmetlerimiz', href: 'hizmetlerimiz.html', match: ['hizmetlerimiz.html'] },
         { label: 'Referanslar', href: 'portfolio-overview.html', match: ['portfolio-overview.html', 'portfolio-item.html'] },
@@ -24,7 +24,7 @@
     /* Bütün sayfalarda aynı marka alanını oluştur. */
     var brand = document.createElement('a');
     brand.className = 'navbar-brand og-brand';
-    brand.href = 'index.html';
+    brand.href = './';
     brand.setAttribute('aria-label', 'OGEN Yapı Teknik - Anasayfa');
 
     var logo = document.createElement('img');
@@ -194,7 +194,7 @@
     if (!footer) return;
 
     var links = [
-        ['Anasayfa', 'index.html'],
+        ['Anasayfa', './'],
         ['Hakkımızda', 'about.html'],
         ['Hizmetlerimiz', 'hizmetlerimiz.html'],
         ['Referanslar', 'portfolio-overview.html'],
